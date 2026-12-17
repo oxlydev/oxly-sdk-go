@@ -1,0 +1,536 @@
+{
+ "_comment": "Generated with ethers 6 and Anchor from the program IDL, not with this SDK. The private key is a public test value, never fund it.",
+ "evm": {
+  "privateKey": "0x50f154a20e380b714fd9dbfb5fa7c554021fde7d59cc21cd542671a5f7b7bd09",
+  "address": "0xB750Ac00252E131253176d91B2975DC2e8BECa18",
+  "orderIds": [
+   {
+    "side": "sell",
+    "base": "0xd8b8A0431D840B5783aeA1Fd01786BC26F35aC0F",
+    "quote": "0xafd36c36692dcb35e6D76bdD93202F5C04c0BAFF",
+    "price": "65000000000000000000000",
+    "amount": "1000000000000000",
+    "nonce": "1",
+    "expiresAt": "1800000000",
+    "orderId": "0xa70b4d5bf47dca34e2bb0401d4544c4a0cf21bea35558e14a79173a17cd54bca"
+   },
+   {
+    "side": "buy",
+    "base": "0x0000000000000000000000000000000000000000",
+    "quote": "0xafd36c36692dcb35e6D76bdD93202F5C04c0BAFF",
+    "price": "650250000",
+    "amount": "1900000000000000",
+    "nonce": "1797521037188123",
+    "expiresAt": "1800000000",
+    "orderId": "0x5b3f36f5a6a780bc2cabaeb813b7e12907890b44228a6f0a93fb3002ea313f51"
+   },
+   {
+    "side": "buy",
+    "base": "0xd8b8A0431D840B5783aeA1Fd01786BC26F35aC0F",
+    "quote": "0x0000000000000000000000000000000000000000",
+    "price": "340282366920938463463374607431768211455",
+    "amount": "340282366920938463463374607431768211455",
+    "nonce": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+    "expiresAt": "281474976710655",
+    "orderId": "0xaf9097b13b067e182904a43b66d1be6b08104874f30f98f920fc58a0ee90aa9c"
+   }
+  ],
+  "tokens": {
+   "base": "0xd8b8A0431D840B5783aeA1Fd01786BC26F35aC0F",
+   "quote": "0xafd36c36692dcb35e6D76bdD93202F5C04c0BAFF",
+   "oxly": "0xD1521175Fe374a56d8A83a4930a34f8b3e4e4b02",
+   "relayer": "0xDfcCcdfbd65d75a8Bc1C273FB02e80BF3446b516"
+  },
+  "typedData": [
+   {
+    "name": "PlaceOrder",
+    "domain": {
+     "name": "OxlyRelayer",
+     "version": "1",
+     "chainId": 97,
+     "verifyingContract": "0xDfcCcdfbd65d75a8Bc1C273FB02e80BF3446b516"
+    },
+    "message": {
+     "trader": "0xB750Ac00252E131253176d91B2975DC2e8BECa18",
+     "side": 1,
+     "baseToken": "0xd8b8A0431D840B5783aeA1Fd01786BC26F35aC0F",
+     "quoteToken": "0xafd36c36692dcb35e6D76bdD93202F5C04c0BAFF",
+     "price": "65000000000000000000000",
+     "amount": "1000000000000000",
+     "nonce": "1797521037188123",
+     "expiry": "1800000000",
+     "maxFeePerGas": "90000000000000",
+     "deadline": "1797521637"
+    },
+    "digest": "0xc28486bdf70403b73570c8b93db3b5ee48ef56f58cf4ff2bab197131dc1ad94c",
+    "signature": "0xe8d84f951e4fb1974fbe45c5b56b18896baa9ddbd010d1864e8bf0e840722f700aa80effae7677e2aa58235b36f034b3c7b3ef549d6926eb33b8abe67b9798561c"
+   },
+   {
+    "name": "CancelOrder",
+    "domain": {
+     "name": "OxlyRelayer",
+     "version": "1",
+     "chainId": 97,
+     "verifyingContract": "0xDfcCcdfbd65d75a8Bc1C273FB02e80BF3446b516"
+    },
+    "message": {
+     "trader": "0xB750Ac00252E131253176d91B2975DC2e8BECa18",
+     "orderId": "0xa70b4d5bf47dca34e2bb0401d4544c4a0cf21bea35558e14a79173a17cd54bca",
+     "maxFeePerGas": "90000000000000",
+     "deadline": "1797521637"
+    },
+    "digest": "0x94407a9b5910da6fdb9eda9ead532044ab2d39d3e41bb7c0f7f7e265591ceeea",
+    "signature": "0x6b1a2c988d8097a413cb128dbfbca306a9efb52d202b39f03edbea1531cd1c8160785f9af529d87e0f41a938a9a7d2b6441210a41762d5b03e3743211656c8511b"
+   },
+   {
+    "name": "Permit",
+    "domain": {
+     "name": "Oxly",
+     "version": "1",
+     "chainId": 97,
+     "verifyingContract": "0xd8b8A0431D840B5783aeA1Fd01786BC26F35aC0F"
+    },
+    "message": {
+     "owner": "0xB750Ac00252E131253176d91B2975DC2e8BECa18",
+     "spender": "0xD1521175Fe374a56d8A83a4930a34f8b3e4e4b02",
+     "value": "1000000000000000000",
+     "nonce": "3",
+     "deadline": "1797524637"
+    },
+    "digest": "0x7387515967a22d0b7247be2469fe6036ba338ecce1cea5a52f478705142e9bc0",
+    "signature": "0x0c00d2e12ec3dde1774fcae05d9272f4e747288de4329d713327cb641a40568d0addf14d27f62ee320187e3f9dac4a010839501c052a7bd0372347eabbb481a61b"
+   }
+  ],
+  "login": {
+   "message": "Welcome to Oxly DEX!\n\nNonce: 89e05f9229b1463ea20a7219c606e8e0",
+   "signature": "0x43e6889cee22309564b005092ef5c5dc1733c766bed24f584a6a153143714b05476f6f25665f49e49c576639939482be522502e6ceca486bb7a7ca2b4dbd09e21c"
+  },
+  "calldata": {
+   "placeAskToken": "0x2d9138cda70b4d5bf47dca34e2bb0401d4544c4a0cf21bea35558e14a79173a17cd54bca0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000d8b8a0431d840b5783aea1fd01786bc26f35ac0f000000000000000000000000afd36c36692dcb35e6d76bdd93202f5c04c0baff000000000000000000000000000000000000000000000dc3a8351f3d86a0000000000000000000000000000000000000000000000000000000038d7ea4c68000000000000000000000000000000000000000000000000000000000006b49d200",
+   "cancelOrder": "0x7489ec23a70b4d5bf47dca34e2bb0401d4544c4a0cf21bea35558e14a79173a17cd54bca",
+   "orderPlacedTopic": "0x2f60a97572624bf6145d1a4af05c26f83462621f290a2a5aacd5678f4b19718a"
+  }
+ },
+ "solana": {
+  "programId": "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+  "trader": "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+  "seed": "0x3e4a4dca8bdc86f7f3e25587555b84d6681ffdf5ee080beb658e164503cf65f1",
+  "baseMint": "FjFq5gPUrxsxVfszJTgxKwD6mUKZEwhGJDMUPkukKXzE",
+  "quoteMint": "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+  "market": "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+  "price": "150000000",
+  "amount": "100000000",
+  "nonce": "1797521037188123",
+  "expiresAt": "1800000000",
+  "orderIds": {
+   "sell": "0x77aadce6ef671e951aa577daa3c672502f9ab2b0a0c573a121082e67b4bea693",
+   "buy": "0xe9704aab4301d6cd4b050576448af3f216088254e55ce1e024530111bcf3b96f"
+  },
+  "instructions": {
+   "placeAsk": {
+    "data": "ab9411e1ed2b16d477aadce6ef671e951aa577daa3c672502f9ab2b0a0c573a121082e67b4bea6931bdce5fad562060080d1f0080000000000e1f5050000000000d2496b00000000",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      1
+     ],
+     [
+      "6o3E4m4FLHMhAxaCuYd5TprVKkPvGkvMdcbRp2Jgw7Aa",
+      0,
+      0
+     ],
+     [
+      "FjFq5gPUrxsxVfszJTgxKwD6mUKZEwhGJDMUPkukKXzE",
+      0,
+      0
+     ],
+     [
+      "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+      0,
+      0
+     ],
+     [
+      "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+      0,
+      1
+     ],
+     [
+      "55eCcuejmA9KsxyG9vAqSWtxUGWUwSEw6bJDHnfufXXG",
+      0,
+      1
+     ],
+     [
+      "AzisxEmNpNLCwMrTQtgsNLL7MvDDDyTrnn28pMQVFqTN",
+      0,
+      1
+     ],
+     [
+      "2dBEwzrbiJzFM6uisuxh5zHgqe61kH3yD2RFRQVjAyTD",
+      0,
+      1
+     ],
+     [
+      "Brat74wzuGyuoa1WaQCEFsaNC8iKt151XgCZ78ohTq7H",
+      0,
+      1
+     ],
+     [
+      "47XJDZQEkHbm11EcmuSuN1qYb2xXX68vihqwNkMoW2Fs",
+      0,
+      1
+     ],
+     [
+      "EvZE5LfhiBZ3eD9MmdJQjanWpPXVZSZXfSr3BhS52qij",
+      0,
+      1
+     ],
+     [
+      "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      0,
+      0
+     ],
+     [
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      0,
+      0
+     ],
+     [
+      "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      0,
+      0
+     ],
+     [
+      "11111111111111111111111111111111",
+      0,
+      0
+     ],
+     [
+      "BPEJKyAqWyKjSgim2Ps1A9JJ3dEi4ScvexMxZeFEPXZC",
+      0,
+      0
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ]
+    ]
+   },
+   "placeBid": {
+    "data": "ee4d945bc8975c92e9704aab4301d6cd4b050576448af3f216088254e55ce1e024530111bcf3b96f1bdce5fad562060080d1f0080000000000e1f5050000000000d2496b00000000",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      1
+     ],
+     [
+      "6o3E4m4FLHMhAxaCuYd5TprVKkPvGkvMdcbRp2Jgw7Aa",
+      0,
+      0
+     ],
+     [
+      "FjFq5gPUrxsxVfszJTgxKwD6mUKZEwhGJDMUPkukKXzE",
+      0,
+      0
+     ],
+     [
+      "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+      0,
+      0
+     ],
+     [
+      "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+      0,
+      1
+     ],
+     [
+      "Dud419LbmHoVvZoCK2PjVQVnZJ8wN35VLv22psVEWSKo",
+      0,
+      1
+     ],
+     [
+      "AzisxEmNpNLCwMrTQtgsNLL7MvDDDyTrnn28pMQVFqTN",
+      0,
+      1
+     ],
+     [
+      "2dBEwzrbiJzFM6uisuxh5zHgqe61kH3yD2RFRQVjAyTD",
+      0,
+      1
+     ],
+     [
+      "Brat74wzuGyuoa1WaQCEFsaNC8iKt151XgCZ78ohTq7H",
+      0,
+      1
+     ],
+     [
+      "47XJDZQEkHbm11EcmuSuN1qYb2xXX68vihqwNkMoW2Fs",
+      0,
+      1
+     ],
+     [
+      "EvZE5LfhiBZ3eD9MmdJQjanWpPXVZSZXfSr3BhS52qij",
+      0,
+      1
+     ],
+     [
+      "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      0,
+      0
+     ],
+     [
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      0,
+      0
+     ],
+     [
+      "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+      0,
+      0
+     ],
+     [
+      "11111111111111111111111111111111",
+      0,
+      0
+     ],
+     [
+      "BPEJKyAqWyKjSgim2Ps1A9JJ3dEi4ScvexMxZeFEPXZC",
+      0,
+      0
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ]
+    ]
+   },
+   "cancelAsk": {
+    "data": "5f81edf00831df8400070000000500000001000000",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      0
+     ],
+     [
+      "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+      0,
+      1
+     ],
+     [
+      "55eCcuejmA9KsxyG9vAqSWtxUGWUwSEw6bJDHnfufXXG",
+      0,
+      1
+     ],
+     [
+      "AzisxEmNpNLCwMrTQtgsNLL7MvDDDyTrnn28pMQVFqTN",
+      0,
+      1
+     ],
+     [
+      "FjFq5gPUrxsxVfszJTgxKwD6mUKZEwhGJDMUPkukKXzE",
+      0,
+      0
+     ],
+     [
+      "47XJDZQEkHbm11EcmuSuN1qYb2xXX68vihqwNkMoW2Fs",
+      0,
+      1
+     ],
+     [
+      "2dBEwzrbiJzFM6uisuxh5zHgqe61kH3yD2RFRQVjAyTD",
+      0,
+      1
+     ],
+     [
+      "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      0,
+      0
+     ],
+     [
+      "BPEJKyAqWyKjSgim2Ps1A9JJ3dEi4ScvexMxZeFEPXZC",
+      0,
+      0
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ]
+    ]
+   },
+   "cancelBidNoAccount": {
+    "data": "5f81edf00831df8401070000000500000001000000",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      0
+     ],
+     [
+      "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+      0,
+      1
+     ],
+     [
+      "Dud419LbmHoVvZoCK2PjVQVnZJ8wN35VLv22psVEWSKo",
+      0,
+      1
+     ],
+     [
+      "AzisxEmNpNLCwMrTQtgsNLL7MvDDDyTrnn28pMQVFqTN",
+      0,
+      1
+     ],
+     [
+      "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+      0,
+      0
+     ],
+     [
+      "EvZE5LfhiBZ3eD9MmdJQjanWpPXVZSZXfSr3BhS52qij",
+      0,
+      1
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ],
+     [
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      0,
+      0
+     ],
+     [
+      "BPEJKyAqWyKjSgim2Ps1A9JJ3dEi4ScvexMxZeFEPXZC",
+      0,
+      0
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ]
+    ]
+   },
+   "settleQuote": {
+    "data": "af2ab957908366d4",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      0
+     ],
+     [
+      "FjFq5gPUrxsxVfszJTgxKwD6mUKZEwhGJDMUPkukKXzE",
+      0,
+      0
+     ],
+     [
+      "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+      0,
+      0
+     ],
+     [
+      "7Ao4MqzuiszgQhpqkpgCVXNCaxMH4UecJ9dbV1y4QBwB",
+      0,
+      1
+     ],
+     [
+      "AzisxEmNpNLCwMrTQtgsNLL7MvDDDyTrnn28pMQVFqTN",
+      0,
+      1
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ],
+     [
+      "Brat74wzuGyuoa1WaQCEFsaNC8iKt151XgCZ78ohTq7H",
+      0,
+      1
+     ],
+     [
+      "47XJDZQEkHbm11EcmuSuN1qYb2xXX68vihqwNkMoW2Fs",
+      0,
+      1
+     ],
+     [
+      "EvZE5LfhiBZ3eD9MmdJQjanWpPXVZSZXfSr3BhS52qij",
+      0,
+      1
+     ],
+     [
+      "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      0,
+      0
+     ],
+     [
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      0,
+      0
+     ],
+     [
+      "BPEJKyAqWyKjSgim2Ps1A9JJ3dEi4ScvexMxZeFEPXZC",
+      0,
+      0
+     ],
+     [
+      "F79Py568ttjGSebPiDusMBULXKtEDTTbH29YHRyJLWc",
+      0,
+      0
+     ]
+    ]
+   },
+   "createTokenAccount": {
+    "data": "01",
+    "keys": [
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      1,
+      1
+     ],
+     [
+      "Brat74wzuGyuoa1WaQCEFsaNC8iKt151XgCZ78ohTq7H",
+      0,
+      1
+     ],
+     [
+      "9rE5EM6skeibuYcD8uoJTdfF31iJx6SVke7dhd9rZgQ8",
+      0,
+      0
+     ],
+     [
+      "HA4iVw5Q2dtn419T1Fujc7fzGhkRVbzpQ4enuEGH1NhJ",
+      0,
+      0
+     ],
+     [
+      "11111111111111111111111111111111",
+      0,
+      0
+     ],
+     [
+      "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "marketAccount": "dbbed53700e3c69adad6c73365614e5618ae0fde04052562a860505c854a0d50829820eed31d02eff00d6b529cb1ca537cef37461761ac3072290f7b9c40e1dfa4d4c8d8b9f728b506ddf6e1d765a193d9cbe146ceeb79ac1cb485ed5f5b37913a8cf5857eff00a906ddf6e1ee758fde18425dbce46ccddab61afc4d83b90d27febdf928d8a18bfc2e3ecd6882ea5d86a53131ba7e6b4835a749288e2099265a46178de57627e7aacee0267c166c5953317e70be6a7ef12151e9f3116d0dead5ef6ef581e7ecbe3c09060204010140420f0000000000a086010000000000670000000100000005000000000000000600000000000000bfc735845bf01611d8bf0079297e868551ab5af3d8a4da7f6aa918aeefee579e3c9f222c477f467d121f7b90c478ebb97f7f0a16395d05f2af2e05e06b9d2743",
+  "traderState": "7c2165119e4f1a8c5ba86d3bfd2067ecd4dff5ca7e6b9ee0c5e329041e7044e80b9e5e21d50e53768379bc96455525cfe23dc5945cce32e33bb384ffe7d794d90d68b242529228c90b000000000000001600000000000000030001",
+  "book": "482ce18db28261395ba86d3bfd2067ecd4dff5ca7e6b9ee0c5e329041e7044e80b9e5e21d50e537600000000080000000600000000000000bdadfa33dc9edb07c7f143e329c33ffc60cc9edb791328ee3f234a59943493701e6367b67aa2bfd5a643ca211859dba1c8364105826caf21489b5b2bc201e5538403000000000000e8030000000000001e000000000000000000000000000000000000000000000000d2496b00000000002f685900000000050000000000000000000000010000000fa02951c11868988799251b742c1dc7f70e79943bbb702b88c46f66d716f09db685ee3e9d2d5d786ad73eb5c4dc0a29f0ec17ec37f8382894e4d2063155142cb603000000000000e8030000000000001e000000000000009001000000000000000000000000000000d2496b00000000002f68590000000006000000000000000000000002000000ef1cc318c031f6538ef09fbcfd6bb018a44dd0852d289c0466c29619432b1517357caa3f2a82e80831f926c3984ee47d81bcf429b620c4859aa9500373d2a185b603000000000000e8030000000000001e000000000000000000000000000000000000000000000000f1536500000000002f68590000000007000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008edd3a37900eaeaeafaa4abe9f1f044f1abcdd845086faed5a0bf050a1651cf02230b5ff2114ee94af182e030123e3ff518f56de1d130f6a1966a766ed0e7f772003000000000000e8030000000000001e000000000000000000000000000000000000000000000000105e5f00000000002f685900000000080000000000000000000000010000009e474f029ebd39c3dd897dacd9abb44494343067c591bd6eb3a629145fab445bb2533aeb663df1dcbf34d9e692985fd7d8c92416d86262e1fcf3041b117f8f5cde03000000000000e8030000000000001e000000000000000000000000000000000000000000000000d2496b00000000002f6859000000000900000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f1761463965e8082e0b0edcc3994f27d448fbbf64380455440c8f42943816e00a28ea38e1c64620dc02a7bafda3053087cee57ac9a90f2008149c7366c61ad75bc02000000000000e8030000000000001e000000000000000000000000000000000000000000000000d2496b00000000002f6859000000000a000000000000000000000001000000",
+  "evictions": [
+   "BMx3ydfXo3xa3kjpt6ZnKzgPgW462HYspX7hNSgRdz5k",
+   "6AMQZnyRRse7B2VmJ9shf5wG22AmJQoxfgm1RTuGkYvK",
+   "3tF35VtNqAYZt6t3DdM38xPkw7JrLFEgKVE3AAzpDPyM"
+  ],
+  "evictionNow": 1750000000
+ }
+}
