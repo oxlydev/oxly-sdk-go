@@ -75,7 +75,7 @@ On BSC you can sign an order and let Oxly send it. You pay with OXG, which you e
 rest is paid in OXLY, and `MaxOXLYFee` caps that. Zero means OXG only.
 
 ```go
-trader.Relay.MaxOXLYFee = big.NewInt(0)
+trader.Relay.MaxOXLYFee, _ = oxly.ParseUnits("25", 18) // at most 25 OXLY
 order, err := trader.Relay.PlaceOrder(ctx, oxly.OrderRequest{Market: "BTCB/USDT", Side: oxly.Buy, Price: "60000", Amount: "0.001"})
 _, err = trader.Relay.CancelOrder(ctx, order.OrderID)
 ```
